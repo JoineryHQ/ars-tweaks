@@ -87,11 +87,13 @@ add_action('wp_enqueue_scripts', function () {
     "
         jQuery(function($){
             $('.ars-clickable-group').each(function(){
-                var \$groupdiv = $(this);
-                var href = \$groupdiv.find('a:first').attr('href');
+                var groupdiv = $(this);
+                var href=groupdiv.find('a:first').attr('href');
+                groupdiv.prepend('<a class=ars-clickable-group-link href=' + href + '>');
+                  return;
                 if (href) {
-                    \$groupdiv.css('cursor','pointer');
-                    \$groupdiv.on('click', function(e){
+                    groupdiv.css('cursor','pointer');
+                    groupdiv.on('click', function(e){
                         if(!$(e.target).is('a, button, input, .no-link')) {
                             window.location = href;
                         }

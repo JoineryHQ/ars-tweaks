@@ -5,40 +5,11 @@
  * themes seem (to me) rather messy, not worth the effort at this point.
 */
 
-/*
-div.ars-clickable-group h2,
-div.ars-clickable-group h3,
-div.ars-clickable-group h4,
-div.ars-clickable-group h5,
-div.ars-clickable-group h6 {
-  display: block;
-  background: rgba(255, 255, 255, .5);
-  padding: 1em 0;
+/* style clickable-group div links to take full height/width. */
+.ars-clickable-group a.ars-clickable-group-link {
+  display: inline-block;
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  z-index: 10000;
 }
-
-div.ars-clickable-group:hover h2,
-div.ars-clickable-group:hover h3,
-div.ars-clickable-group:hover h4,
-div.ars-clickable-group:hover h5,
-div.ars-clickable-group:hover h6 {
-  background: rgba(255, 255, 255, .75);
-}
-
-div.ars-clickable-group h2 a,
-div.ars-clickable-group h3 a,
-div.ars-clickable-group h4 a,
-div.ars-clickable-group h5 a,
-div.ars-clickable-group h6 a {
-  text-decoration: none;
-}
-
-
-.wppb-user-forms > ul {
-  max-width: revert !important;
-}
-
-a.wp-block-navigation-item__content.is-active {
-  background: lightgray;
-  padding: .5em;
-}
-*/
